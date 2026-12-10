@@ -1,4 +1,4 @@
-![Hi, I'm Pavel — a junior QA engineer.](https://mark.sylphx.com/api/v1/mark/hero.svg?text=Hi,+I%27m+Pavel+%E2%80%94+a+junior+QA+engineer.-nl-I+find+bugs+faster+than+they+can+make+it+to+production.&type=aurora\&theme=grape\&animation=type\&width=881)
+![Hi, I'm Pavel — a junior QA engineer.](https://mark.sylphx.com/api/v1/mark/hero.svg?text=Hi,+I%27m+Pavel+%E2%80%94+a+junior+QA+engineer.-nl-I+find+bugs+faster+than+they+can+make+it+to+production&type=aurora\&theme=grape\&animation=type\&width=881)
 
 <!--
 **PabloLemon/PabloLemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
